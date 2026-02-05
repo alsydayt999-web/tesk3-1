@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "tesk3": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
